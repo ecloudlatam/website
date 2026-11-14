@@ -1,5 +1,20 @@
 import type { Metadata, Viewport } from "next";
+import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-sans",
+  display: "swap",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-mono",
+  display: "swap",
+});
 
 export const viewport: Viewport = {
   themeColor: "#ffffff",
@@ -10,35 +25,11 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "Ecloudlab — Desarrollo de Software a Medida y Soluciones con IA | Brian Pomaquero",
+    default: "Ecloudlab — Software a Medida y Agentes de IA en Ecuador",
     template: "%s — Ecloudlab",
   },
   description:
-    "Ecloudlab es un estudio de desarrollo de software y laboratorio de IA liderado por Brian Pomaquero. Creamos todo tipo de soluciones de software a medida: aplicaciones web, plataformas SaaS, APIs en la nube, automatización de procesos y agentes de IA autónomos.",
-  keywords: [
-    "Ecloudlab",
-    "Brian Pomaquero",
-    "Desarrollador de Software",
-    "Desarrollo de Software a Medida",
-    "Soluciones de Software",
-    "Desarrollo Web",
-    "Desarrollo SaaS",
-    "Arquitectura Cloud",
-    "Integración de APIs",
-    "Automatización de Procesos",
-    "Agentes de IA",
-    "Inteligencia Artificial",
-    "Sistemas Autónomos",
-    "Facturación Electrónica SRI",
-    "Nexus Bank Agent",
-    "Nexus Shop",
-    "Next.js",
-    "Python",
-    "TypeScript",
-    "LangGraph",
-    "Custom Software Development",
-    "Full-Stack Developer",
-  ],
+    "Estudio de desarrollo de software a medida, plataformas SaaS, facturación electrónica SRI y agentes de IA autónomos en Ecuador y LATAM, por Brian Pomaquero.",
   authors: [{ name: "Brian Pomaquero", url: "https://www.brianpomaquero.com/" }],
   creator: "Brian Pomaquero",
   publisher: "Ecloudlab",
@@ -59,16 +50,15 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    locale: "es_ES",
-    alternateLocale: ["en_US"],
+    locale: "es_EC",
     url: "https://ecloudlab.com",
-    title: "Ecloudlab — Desarrollo de Software a Medida y Soluciones con IA",
+    title: "Ecloudlab — Software a Medida y Agentes de IA en Ecuador",
     description:
-      "Desarrollador full-stack creando todo tipo de soluciones de software: aplicaciones web, SaaS, APIs en la nube, automatización y agentes de IA autónomos.",
+      "Desarrollo de software a medida, plataformas SaaS, facturación electrónica SRI, automatización cloud y agentes de IA autónomos.",
     siteName: "Ecloudlab",
     images: [
       {
-        url: "/og-preview.svg",
+        url: "/og-preview.png",
         width: 1200,
         height: 630,
         alt: "Ecloudlab — Desarrollo de Software a Medida y Soluciones con IA",
@@ -77,14 +67,15 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ecloudlab — Desarrollo de Software a Medida y Soluciones con IA",
+    title: "Ecloudlab — Software a Medida y Agentes de IA en Ecuador",
     description:
-      "Creamos todo tipo de soluciones de software: aplicaciones web, backends en la nube, automatización y agentes de IA autónomos.",
-    images: ["/og-preview.svg"],
+      "Desarrollo de software a medida, plataformas SaaS, facturación electrónica SRI y agentes de IA autónomos.",
+    images: ["/og-preview.png"],
     creator: "@edwardrian",
   },
   icons: {
     icon: "/favicon.svg",
+    apple: "/apple-icon.png",
   },
 };
 
@@ -113,7 +104,7 @@ export default function RootLayout({
         "@id": "https://ecloudlab.com/#organization",
         name: "Ecloudlab",
         url: "https://ecloudlab.com/",
-        logo: "https://ecloudlab.com/favicon.svg",
+        logo: "https://ecloudlab.com/apple-icon.png",
         description:
           "Estudio de ingeniería de software y laboratorio de IA enfocado en crear soluciones web, cloud, automatización y agentes autónomos.",
         founder: {
@@ -123,14 +114,24 @@ export default function RootLayout({
           "https://www.brianpomaquero.com/",
           "https://github.com/edwardrian",
           "https://www.linkedin.com/in/pomaqueroquimiz/",
-          "https://nexus-bank.ecloudlab.com/",
-          "https://fact.ecloudlab.com/",
         ],
         contactPoint: {
           "@type": "ContactPoint",
           email: "ecloudlatam@gmail.com",
           contactType: "Soporte y Contacto",
+          areaServed: ["EC", "LATAM"],
+          availableLanguage: ["es", "en"],
         },
+        areaServed: [
+          {
+            "@type": "Country",
+            name: "Ecuador",
+          },
+          {
+            "@type": "Place",
+            name: "Latinoamérica",
+          },
+        ],
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Servicios de Desarrollo de Software",
@@ -202,35 +203,14 @@ export default function RootLayout({
           "LangGraph",
         ],
       },
-      {
-        "@type": "SoftwareApplication",
-        name: "Nexus Bank Agent",
-        applicationCategory: "BusinessApplication",
-        operatingSystem: "Cloud / Telegram",
-        url: "https://nexus-bank.ecloudlab.com/",
-        author: {
-          "@id": "https://ecloudlab.com/#organization",
-        },
-        description:
-          "Copiloto bancario autónomo multiusuario en Telegram con Google Cloud Pub/Sub, LangGraph y Gemini.",
-      },
-      {
-        "@type": "SoftwareApplication",
-        name: "Nexus Shop",
-        applicationCategory: "BusinessApplication",
-        operatingSystem: "Web / Telegram",
-        url: "https://fact.ecloudlab.com/",
-        author: {
-          "@id": "https://ecloudlab.com/#organization",
-        },
-        description:
-          "Plataforma de catálogo de productos y servicios, control de inventario y facturación electrónica SRI con bot de Telegram e IA.",
-      },
     ],
   };
 
   return (
-    <html lang="es">
+    <html
+      lang="es"
+      className={`${plusJakartaSans.variable} ${jetbrainsMono.variable}`}
+    >
       <head>
         <script
           type="application/ld+json"

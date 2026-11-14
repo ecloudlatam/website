@@ -2,24 +2,23 @@ import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://ecloudlab.com";
-  const lastModified = new Date();
 
   return [
     {
       url: baseUrl,
-      lastModified,
+      lastModified: "2026-11-14",
       changeFrequency: "weekly",
       priority: 1.0,
     },
     {
       url: `${baseUrl}/privacy`,
-      lastModified,
+      lastModified: "2026-11-01",
       changeFrequency: "monthly",
       priority: 0.5,
     },
     {
       url: `${baseUrl}/terms`,
-      lastModified,
+      lastModified: "2026-11-01",
       changeFrequency: "monthly",
       priority: 0.5,
     },

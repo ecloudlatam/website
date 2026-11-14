@@ -87,7 +87,7 @@ export function ProjectsGrid() {
               </h3>
 
               <p className="text-sm text-neutral-500 leading-relaxed mb-6">
-                Plataforma de catálogo de productos y servicios, control de inventario y facturación electrónica SRI. Administra tu negocio desde el panel web o emite comprobantes electrónicos desde un bot de Telegram con IA.
+                Plataforma de catálogo de productos y servicios, control de inventario y facturación electrónica SRI en Ecuador. Administra tu negocio desde el panel web o emite comprobantes electrónicos desde un bot de Telegram con IA.
               </p>
 
               <div className="flex flex-wrap gap-1.5 mb-6">

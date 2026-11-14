@@ -32,6 +32,9 @@ export function Navbar() {
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-8 text-xs font-medium text-neutral-500">
+          <Link href="#services" className="hover:text-neutral-900 transition-colors">
+            Servicios
+          </Link>
           <Link href="#projects" className="hover:text-neutral-900 transition-colors">
             Proyectos
           </Link>
@@ -41,8 +44,8 @@ export function Navbar() {
           <Link href="#creator" className="hover:text-neutral-900 transition-colors">
             Fundador
           </Link>
-          <Link href="#contact" className="hover:text-neutral-900 transition-colors">
-            Contacto
+          <Link href="#faq" className="hover:text-neutral-900 transition-colors">
+            FAQ
           </Link>
         </nav>
 
@@ -79,6 +82,13 @@ export function Navbar() {
       {mobileOpen && (
         <div className="md:hidden border-t border-neutral-100 bg-white px-4 py-5 flex flex-col gap-3">
           <Link
+            href="#services"
+            onClick={() => setMobileOpen(false)}
+            className="text-sm font-medium text-neutral-600 hover:text-neutral-900 py-1"
+          >
+            Servicios
+          </Link>
+          <Link
             href="#projects"
             onClick={() => setMobileOpen(false)}
             className="text-sm font-medium text-neutral-600 hover:text-neutral-900 py-1"
@@ -100,11 +110,11 @@ export function Navbar() {
             Fundador
           </Link>
           <Link
-            href="#contact"
+            href="#faq"
             onClick={() => setMobileOpen(false)}
             className="text-sm font-medium text-neutral-600 hover:text-neutral-900 py-1"
           >
-            Contacto
+            FAQ
           </Link>
           <div className="pt-3 border-t border-neutral-100 flex flex-col gap-2">
             <a

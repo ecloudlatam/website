@@ -9,17 +9,17 @@ export function Hero() {
         {/* Minimal Status Pill */}
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-neutral-200 bg-gray-50 text-neutral-600 text-xs font-medium mb-8">
           <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-          <span>Desarrollo de Software a Medida e IA</span>
+          <span>Desarrollo de Software a Medida e IA · Ecuador y LATAM</span>
         </div>
 
         {/* Clean Minimalist Heading */}
         <h1 className="text-4xl sm:text-6xl font-bold tracking-tight text-neutral-900 mb-6 leading-[1.1]">
-          Soluciones de Software e IA Autónoma.
+          Desarrollo de Software a Medida e IA Autónoma.
         </h1>
 
         {/* Concise Subtitle */}
         <p className="text-base sm:text-lg text-neutral-500 max-w-xl mx-auto mb-10 leading-relaxed">
-          Diseñamos y desarrollamos todo tipo de software a medida: aplicaciones web, plataformas SaaS, APIs en la nube, automatización de procesos y agentes de IA autónomos.
+          Diseñamos y desarrollamos aplicaciones web, plataformas SaaS, facturación electrónica SRI, APIs en la nube, automatización de procesos y agentes de IA autónomos para empresas en Ecuador y Latinoamérica.
         </p>
 
         {/* Simple Action CTAs */}
