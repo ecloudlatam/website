@@ -14,6 +14,23 @@ export default function Home() {
     "@graph": [
       {
         "@type": "SoftwareApplication",
+        name: "Fact Ecloudlab",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web / Telegram",
+        url: "https://fact.ecloudlab.com/",
+        author: {
+          "@id": "https://ecloudlab.com/#organization",
+        },
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "USD",
+        },
+        description:
+          "Plataforma de facturación electrónica SRI en segundos por WhatsApp y Telegram (voz o texto) y simulador de llamadas con IA para equipos de ventas. Sin mensualidades, pago por uso.",
+      },
+      {
+        "@type": "SoftwareApplication",
         name: "Nexus Bank Agent",
         applicationCategory: "BusinessApplication",
         operatingSystem: "Cloud / Telegram",
@@ -28,23 +45,6 @@ export default function Home() {
         },
         description:
           "Copiloto bancario autónomo multiusuario en Telegram con Google Cloud Pub/Sub, LangGraph y Gemini.",
-      },
-      {
-        "@type": "SoftwareApplication",
-        name: "Nexus Shop",
-        applicationCategory: "BusinessApplication",
-        operatingSystem: "Web / Telegram",
-        url: "https://fact.ecloudlab.com/",
-        author: {
-          "@id": "https://ecloudlab.com/#organization",
-        },
-        offers: {
-          "@type": "Offer",
-          price: "0",
-          priceCurrency: "USD",
-        },
-        description:
-          "Plataforma de catálogo de productos y servicios, control de inventario y facturación electrónica SRI en Ecuador con bot de Telegram e IA.",
       },
       {
         "@type": "FAQPage",
@@ -69,8 +69,8 @@ export default function Home() {
       <Navbar />
       <main className="flex-1">
         <Hero />
-        <ServicesSection />
         <ProjectsGrid />
+        <ServicesSection />
         <PhilosophyStack />
         <CreatorSpotlight />
         <FaqSection />

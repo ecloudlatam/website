@@ -21,12 +21,12 @@ export function CallToAction() {
             <span>Contáctanos</span>
           </a>
           <a
-            href="https://nexus-bank.ecloudlab.com/"
+            href="https://fact.ecloudlab.com/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 px-5 py-2.5 text-xs font-medium rounded-full border border-neutral-200 bg-white text-neutral-700 hover:border-neutral-400 hover:text-neutral-900 transition-colors"
           >
-            <span>Probar Agente en Vivo</span>
+            <span>Ir a Fact Ecloudlab</span>
             <ArrowUpRight className="w-3.5 h-3.5 text-neutral-400" />
           </a>
         </div>

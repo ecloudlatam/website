@@ -41,11 +41,11 @@ export function Footer() {
           </div>
 
           <div className="flex flex-wrap items-center gap-6 text-xs text-neutral-500">
-            <Link href="#services" className="hover:text-neutral-900 transition-colors">
-              Servicios
-            </Link>
             <Link href="#projects" className="hover:text-neutral-900 transition-colors">
               Proyectos
+            </Link>
+            <Link href="#services" className="hover:text-neutral-900 transition-colors">
+              Servicios
             </Link>
             <Link href="#faq" className="hover:text-neutral-900 transition-colors">
               FAQ

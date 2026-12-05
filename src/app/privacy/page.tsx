@@ -71,7 +71,7 @@ export default function PrivacyPage() {
                 rel="noopener noreferrer"
                 className="text-neutral-900 underline underline-offset-4"
               >
-                Nexus Shop
+                Fact Ecloudlab
               </a>
               ), recopilamos únicamente los datos mínimos estrictamente necesarios para atender tus solicitudes:
             </p>

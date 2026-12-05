@@ -32,11 +32,11 @@ export function Navbar() {
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-8 text-xs font-medium text-neutral-500">
-          <Link href="#services" className="hover:text-neutral-900 transition-colors">
-            Servicios
-          </Link>
           <Link href="#projects" className="hover:text-neutral-900 transition-colors">
             Proyectos
+          </Link>
+          <Link href="#services" className="hover:text-neutral-900 transition-colors">
+            Servicios
           </Link>
           <Link href="#philosophy" className="hover:text-neutral-900 transition-colors">
             Principios
@@ -52,12 +52,13 @@ export function Navbar() {
         {/* Action CTA */}
         <div className="hidden sm:flex items-center gap-3">
           <a
-            href="https://nexus-bank.ecloudlab.com/"
+            href="https://fact.ecloudlab.com/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-medium rounded-full border border-neutral-200 text-neutral-700 hover:border-neutral-400 hover:text-neutral-900 transition-colors"
           >
-            <span>Nexus Bank</span>
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+            <span>Fact Ecloudlab</span>
             <ArrowUpRight className="w-3 h-3 text-neutral-400" />
           </a>
           <a
@@ -82,18 +83,18 @@ export function Navbar() {
       {mobileOpen && (
         <div className="md:hidden border-t border-neutral-100 bg-white px-4 py-5 flex flex-col gap-3">
           <Link
-            href="#services"
-            onClick={() => setMobileOpen(false)}
-            className="text-sm font-medium text-neutral-600 hover:text-neutral-900 py-1"
-          >
-            Servicios
-          </Link>
-          <Link
             href="#projects"
             onClick={() => setMobileOpen(false)}
             className="text-sm font-medium text-neutral-600 hover:text-neutral-900 py-1"
           >
             Proyectos
+          </Link>
+          <Link
+            href="#services"
+            onClick={() => setMobileOpen(false)}
+            className="text-sm font-medium text-neutral-600 hover:text-neutral-900 py-1"
+          >
+            Servicios
           </Link>
           <Link
             href="#philosophy"
@@ -118,12 +119,13 @@ export function Navbar() {
           </Link>
           <div className="pt-3 border-t border-neutral-100 flex flex-col gap-2">
             <a
-              href="https://nexus-bank.ecloudlab.com/"
+              href="https://fact.ecloudlab.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-1.5 py-2 text-xs font-medium rounded-full border border-neutral-200 text-neutral-800"
             >
-              <span>Nexus Bank</span>
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+              <span>Fact Ecloudlab</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
             <a

@@ -18,9 +18,9 @@ export const faqItems = [
       "Sí. Ecloudlab trabaja con empresas, startups y emprendedores en Ecuador, toda Latinoamérica y proyectos internacionales de forma remota, adaptando integraciones locales como facturación electrónica SRI, pasarelas de pago y flujos empresariales.",
   },
   {
-    question: "¿Qué incluye Nexus Shop para facturación electrónica SRI?",
+    question: "¿Qué incluye Fact Ecloudlab para facturación electrónica SRI e IA?",
     answer:
-      "Nexus Shop combina catálogo web de productos y servicios, control de inventario y emisión de comprobantes electrónicos autorizados por el SRI en Ecuador, con la opción de operar y emitir facturas directamente desde un bot de Telegram con IA.",
+      "Fact Ecloudlab permite emitir facturas electrónicas autorizadas por el SRI en segundos desde WhatsApp y Telegram (por voz o texto) bajo un modelo de pago por uso sin mensualidades (desde USD 0,15 por factura, con consulta al Registro Civil). Además, incluye un simulador de llamadas con IA para entrenar equipos de ventas y módulos opcionales de generación de imágenes con tu marca, chat de voz, proformas y reportes.",
   },
   {
     question: "¿Cómo puedo cotizar un proyecto de software o automatización?",
