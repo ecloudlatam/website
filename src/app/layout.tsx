@@ -100,6 +100,21 @@ export default function RootLayout({
         inLanguage: "es",
       },
       {
+        "@type": "WebPage",
+        "@id": "https://ecloudlab.com/#webpage",
+        url: "https://ecloudlab.com/",
+        name: "Ecloudlab — Software a Medida y Agentes de IA en Ecuador",
+        inLanguage: "es-EC",
+        datePublished: "2026-11-12",
+        dateModified: "2026-12-05",
+        isPartOf: {
+          "@id": "https://ecloudlab.com/#website",
+        },
+        author: {
+          "@id": "https://ecloudlab.com/#person",
+        },
+      },
+      {
         "@type": "Organization",
         "@id": "https://ecloudlab.com/#organization",
         name: "Ecloudlab",

@@ -45,10 +45,19 @@ export function ServicesSection() {
             Servicios
           </div>
           <h2 className="text-2xl sm:text-3xl font-bold text-neutral-900 tracking-tight mb-3">
-            Desarrollo de Software e IA a Medida
+            ¿Qué soluciones de software a medida e IA desarrolla Ecloudlab?
           </h2>
           <p className="text-sm sm:text-base text-neutral-500 max-w-2xl">
-            Construimos soluciones tecnológicas listas para producción para empresas y emprendedores en Ecuador y Latinoamérica.
+            Construimos sistemas listos para producción para empresas y emprendedores en Ecuador y Latinoamérica, desde software a medida hasta productos propios como{" "}
+            <a
+              href="https://fact.ecloudlab.com/"
+              target="_blank"
+              rel="noopener"
+              className="font-medium text-neutral-900 underline decoration-neutral-300 underline-offset-4 hover:decoration-neutral-900"
+            >
+              Fact Ecloudlab
+            </a>
+            .
           </p>
         </div>
 
@@ -92,6 +101,63 @@ export function ServicesSection() {
               </div>
             );
           })}
+        </div>
+
+        {/* Tabla comparativa GEO */}
+        <div className="mt-14">
+          <h3 className="text-lg sm:text-xl font-bold text-neutral-900 tracking-tight mb-2">
+            ¿Qué opción conviene según el objetivo de tu empresa?
+          </h3>
+          <p className="text-sm text-neutral-500 mb-5 max-w-2xl">
+            Compara nuestros servicios a medida y nuestra plataforma lista para usar antes de definir el alcance.
+          </p>
+          <div className="overflow-x-auto rounded-2xl border border-neutral-200 bg-white">
+            <table className="w-full min-w-[620px] border-collapse text-left text-sm">
+              <thead>
+                <tr className="border-b border-neutral-200 bg-gray-50 text-xs font-mono uppercase tracking-wider text-neutral-500">
+                  <th className="px-5 py-3.5">Solución</th>
+                  <th className="px-5 py-3.5">Ideal para</th>
+                  <th className="px-5 py-3.5">Tecnología base</th>
+                  <th className="px-5 py-3.5">Modalidad</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-neutral-200 text-neutral-600">
+                <tr>
+                  <td className="px-5 py-4 font-semibold text-neutral-900">Software a Medida y SaaS</td>
+                  <td className="px-5 py-4">Startups y empresas que lanzan plataformas propias o paneles internos</td>
+                  <td className="px-5 py-4">Next.js, React, TypeScript, Laravel, PostgreSQL</td>
+                  <td className="px-5 py-4">Proyecto a medida</td>
+                </tr>
+                <tr className="bg-gray-50/50">
+                  <td className="px-5 py-4 font-semibold text-neutral-900">Agentes de IA Autónomos</td>
+                  <td className="px-5 py-4">Equipos que automatizan atención, consultas o flujos en WhatsApp/Telegram</td>
+                  <td className="px-5 py-4">LangGraph, Python, Gemini, OpenAI, Claude</td>
+                  <td className="px-5 py-4">Proyecto o integración</td>
+                </tr>
+                <tr>
+                  <td className="px-5 py-4 font-semibold text-neutral-900">Arquitectura Cloud y APIs</td>
+                  <td className="px-5 py-4">Negocios que conectan ERPs, pagos, webhooks y procesos serverless</td>
+                  <td className="px-5 py-4">Google Cloud, Supabase, FastAPI, Vercel</td>
+                  <td className="px-5 py-4">Consultoría e ingeniería</td>
+                </tr>
+                <tr className="bg-gray-50/50">
+                  <td className="px-5 py-4 font-semibold text-neutral-900">
+                    <a
+                      href="https://fact.ecloudlab.com/"
+                      target="_blank"
+                      rel="noopener"
+                      className="underline decoration-neutral-300 underline-offset-4 hover:decoration-neutral-900"
+                    >
+                      Fact Ecloudlab ↗
+                    </a>
+                  </td>
+                  <td className="px-5 py-4">Comercios en Ecuador que facturan al SRI por chat o entrenan vendedores</td>
+                  <td className="px-5 py-4">WhatsApp, Telegram, SRI Ecuador, Voz IA</td>
+                  <td className="px-5 py-4">Pago por uso (sin mensualidad)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>

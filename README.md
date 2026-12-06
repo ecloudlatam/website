@@ -18,10 +18,23 @@
 
 | Project | Status | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **Nexus Bank Agent** *(Flagship)* | 🟢 **Active / Production** | LangGraph, Gemini 1.5, GCP Pub/Sub, Telegram, PostgreSQL | [nexus-bank.ecloudlab.com](https://nexus-bank.ecloudlab.com/) |
+| **Fact Ecloudlab** *(Flagship)* | 🟢 **Active / Production** | Laravel 13, Filament, FastAPI, LangGraph, WhatsApp/Telegram, SRI Ecuador, Voz IA | [fact.ecloudlab.com](https://fact.ecloudlab.com/) |
+| **Nexus Bank Agent** | 🟢 **Active / Production** | LangGraph, Gemini, GCP Pub/Sub, Telegram, PostgreSQL | [nexus-bank.ecloudlab.com](https://nexus-bank.ecloudlab.com/) |
 | **OmniVoice AI** | 🟡 **In Development / Beta** | WebRTC, Whisper Large, ElevenLabs, FastAPI, Docker | Private Preview |
 | **DocuSense Graph** | 🟣 **Research Prototype** | Graph RAG, Neo4j, Claude 3.5, pgvector | Internal Research |
 | **Ecloud Shield** | 🔵 **Core Infrastructure** | Deterministic Guardrails, OAuth 2.1, RLS | System Wide |
+
+---
+
+## 🔍 SEO, GEO e Interlinking del Ecosistema
+
+El sitio principal ([ecloudlab.com](https://ecloudlab.com/)) aplica prácticas de **SEO técnico y GEO (Generative Engine Optimization)** para citación en Google AI Overviews, ChatGPT y Perplexity:
+
+- **Crawlers de IA (`src/app/robots.ts`):** acceso explícito para `OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot` y `Googlebot` (restringiendo únicamente `/api/`).
+- **Anatomía de contenido GEO:** primer párrafo de respuesta directa (60–80 palabras) + bullets clave en `Hero.tsx`, H2s en formato pregunta y tabla comparativa de soluciones en `ServicesSection.tsx`, criterio práctico con autoría de **Brian Pomaquero** y 3 fuentes técnicas (SRI, Next.js, LangGraph) en `CreatorSpotlight.tsx`, y 5 FAQs con `FAQPage` JSON-LD en `FaqSection.tsx`.
+- **Datos estructurados (`src/app/layout.tsx` y `src/app/page.tsx`):** grafos JSON-LD de `WebSite`, `WebPage` (con `datePublished`/`dateModified`), `Organization`, `Person`, `SoftwareApplication` y `FAQPage`.
+- **Interlinking bidireccional:** enlaza contextualmente hacia **Fact Ecloudlab** ([fact.ecloudlab.com](https://fact.ecloudlab.com/)) desde Hero, Proyectos, Servicios/Tabla y FAQ (y Fact Ecloudlab enlaza de vuelta hacia `ecloudlab.com`), manteniendo variedad semántica sin *keyword stuffing*.
+- **Mantenimiento de fechas:** cuando se realicen cambios reales de contenido en la home, actualizar `lastModified` en `src/app/sitemap.ts`, `dateModified` en `src/app/layout.tsx` y la fecha visible en `src/components/CreatorSpotlight.tsx`.
 
 ---
 
@@ -31,28 +44,34 @@
 .
 ├── src/
 │   ├── app/
-│   │   ├── globals.css           # Tailwind base, CSS variables y efectos ambient
+│   │   ├── api/                  # Endpoints API (contacto)
+│   │   ├── globals.css           # Tailwind base, CSS variables y estilos globales
 │   │   ├── layout.tsx            # RootLayout con SEO, viewport, OpenGraph y JSON-LD
-│   │   ├── page.tsx              # Página principal (asamblea de componentes)
-│   │   ├── privacy/
-│   │   │   └── page.tsx          # Política de Privacidad
-│   │   └── terms/
-│   │       └── page.tsx          # Términos de Servicio
+│   │   ├── manifest.ts           # Web App Manifest
+│   │   ├── not-found.tsx         # Página 404
+│   │   ├── page.tsx              # Página principal + JSON-LD SoftwareApplication y FAQPage
+│   │   ├── privacy/page.tsx      # Política de Privacidad
+│   │   ├── robots.ts             # Reglas dinámicas de crawlers (incluye bots IA)
+│   │   ├── sitemap.ts            # Sitemap dinámico
+│   │   └── terms/page.tsx        # Términos de Servicio
 │   └── components/
-│       ├── Navbar.tsx            # Barra de navegación responsive con drawer móvil
-│       ├── Hero.tsx              # Hero impactante + Badge + CTAs
-│       ├── TelemetryConsole.tsx  # Terminal con telemetría de orquestador de agentes
-│       ├── ProjectsGrid.tsx      # Vitrina de experimentos con tarjetas interactivas
-│       ├── PhilosophyStack.tsx   # 4 pilares de arquitectura + Tech Stack matrix
-│       ├── CreatorSpotlight.tsx  # Sección de Brian Pomaquero
+│       ├── AgentGraphSimulator.tsx # Simulador visual de grafo de agentes
 │       ├── CallToAction.tsx      # Banner de contacto
-│       ├── Footer.tsx            # Footer con copia de correo al portapapeles y estado
-│       └── SpotlightCard.tsx     # Tarjeta glassmórfica con efecto spotlight del cursor
+│       ├── CreatorSpotlight.tsx  # Autoría E-E-A-T, criterio técnico, fechas y referencias
+│       ├── FaqSection.tsx        # Preguntas frecuentes + fuente de FAQPage Schema
+│       ├── Footer.tsx            # Footer y contacto
+│       ├── Hero.tsx              # Hero + respuesta directa GEO + bullets clave
+│       ├── Navbar.tsx            # Barra de navegación responsive
+│       ├── PhilosophyStack.tsx   # Pilares de arquitectura + stack técnico
+│       ├── ProjectsGrid.tsx      # Vitrina de sistemas activos (incluye Fact Ecloudlab)
+│       ├── ServicesSection.tsx   # Servicios en formato pregunta + tabla comparativa
+│       ├── SpotlightCard.tsx     # Tarjeta con efecto spotlight
+│       └── TelemetryConsole.tsx  # Consola de telemetría
 ├── public/
-│   ├── favicon.svg               # Isotipo vectorial de la marca
-│   ├── og-preview.svg            # Imagen social preview OpenGraph (1200x630)
-│   ├── robots.txt                # Reglas para crawlers
-│   └── sitemap.xml               # Sitemap indexado
+│   ├── apple-icon.png
+│   ├── favicon.svg
+│   ├── og-preview.png
+│   └── og-preview.svg
 ├── package.json
 ├── tailwind.config.ts
 ├── postcss.config.mjs

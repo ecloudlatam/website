@@ -8,16 +8,19 @@ export function CreatorSpotlight() {
         <div className="rounded-2xl border border-neutral-200 bg-white p-8 sm:p-10 flex flex-col md:flex-row md:items-center justify-between gap-8">
           <div className="max-w-2xl">
             <div className="text-xs font-mono uppercase tracking-widest text-neutral-400 mb-2">
-              Fundador y Desarrollador Full-Stack
+              Autoría y Criterio Técnico · E-E-A-T
             </div>
             <h2 className="text-2xl font-bold text-neutral-900 tracking-tight mb-3">
-              Brian Pomaquero
+              Brian Pomaquero — Fundador de Ecloudlab
             </h2>
+            <p className="text-sm text-neutral-600 leading-relaxed mb-3">
+              Desarrollador de software full-stack y arquitecto de soluciones de IA en Ecuador y Latinoamérica. Diseña sistemas en producción que van desde plataformas SaaS y APIs en la nube hasta agentes autónomos y facturación electrónica integrada al SRI.
+            </p>
             <p className="text-sm text-neutral-500 leading-relaxed mb-6">
-              Desarrollador de software full-stack y arquitecto de soluciones de IA en Ecuador y Latinoamérica. Crea sistemas integrales para cualquier necesidad: desde plataformas web, software a medida y SaaS escalables hasta APIs en la nube, automatización de procesos y agentes autónomos. A través de Ecloudlab, transforma ideas complejas en software sólido y listo para producción.
+              <strong className="font-semibold text-neutral-800">Enfoque práctico:</strong> en empresas de Ecuador y LATAM, el mayor retorno de la IA no está en demos genéricas, sino en conectar modelos de lenguaje directamente a flujos reales —como emitir comprobantes SRI desde WhatsApp o evaluar llamadas comerciales sobre inventarios reales— con control de costos y trazabilidad.
             </p>
 
-            <div className="flex flex-wrap items-center gap-2.5">
+            <div className="flex flex-wrap items-center gap-2.5 mb-6">
               <a
                 href="https://www.brianpomaquero.com/"
                 target="_blank"
@@ -47,6 +50,39 @@ export function CreatorSpotlight() {
                 <Linkedin className="w-3.5 h-3.5" />
                 <span>LinkedIn</span>
               </a>
+            </div>
+
+            <div className="border-t border-neutral-100 pt-4 text-xs text-neutral-500 space-y-2">
+              <p>
+                Publicado: <time dateTime="2026-11-12" className="font-medium text-neutral-700">12 de noviembre de 2026</time> · Última actualización: <time dateTime="2026-12-05" className="font-semibold text-neutral-900">5 de diciembre de 2026</time>
+              </p>
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+                <span className="font-mono uppercase tracking-wider text-[10px] text-neutral-400">Referencias técnicas:</span>
+                <a
+                  href="https://www.sri.gob.ec/facturacion-electronica"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-neutral-700 underline decoration-neutral-300 hover:decoration-neutral-900"
+                >
+                  SRI Facturación Electrónica ↗
+                </a>
+                <a
+                  href="https://nextjs.org/docs"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-neutral-700 underline decoration-neutral-300 hover:decoration-neutral-900"
+                >
+                  Documentación Next.js ↗
+                </a>
+                <a
+                  href="https://langchain-ai.github.io/langgraph/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-neutral-700 underline decoration-neutral-300 hover:decoration-neutral-900"
+                >
+                  LangGraph Docs ↗
+                </a>
+              </div>
             </div>
           </div>
 
